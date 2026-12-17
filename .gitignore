@@ -1,0 +1,10 @@
+/target
+**/*.rs.bk
+.DS_Store
+Thumbs.db
+# 本地私密配置（不提交）
+/secrets.local.toml
+/secrets.local.rs
+*.local.toml
+/.forneth-secrets
+/design/
